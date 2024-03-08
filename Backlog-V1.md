@@ -46,6 +46,7 @@ _- Overlays (to show health, stamina, etc)_
 # **Non-Mandatory:**
 
 _- Extra non-mandatory areas to explore (ex. Hidden areas)_
+_- More Levels_
 _- Level Picker_
 
 
