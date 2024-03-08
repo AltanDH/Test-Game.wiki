@@ -5,49 +5,49 @@
 -  _Movement (left, right, down, jump)_
 -  _Grab onto wall ability (slide down but get a wall bounce)_
 - _Attack (scratch + bite attack)_
--_ Take damage from enemies_
--_ 9 lives/Health_
--_ Regains health from fish and or cat food_
--_ Types of Hats (find along the way)_
--_ Status/equipment/buffs(for the items effect and the hats)_
+- _Take damage from enemies_
+- _9 lives/Health_
+- _Regains health from fish and or cat food_
+- _Types of Hats (find along the way)_
+- _Status/equipment/buffs(for the items effect and the hats)_
 
 ### Possible Hats: (Easy, but make code be easily modifiable)
--_ Knight hat; gives defense and attack_
--_ Chef hat; more health_
--_ Long Blonde Hair; Win to get_
--_ Wizard cat; throw up fire balls _
--_ Sneaky hat; all enemies ignore you (an easy mode)_
--_ Helicopter hat; provides a “double jump”_
+- _Knight hat; gives defense and attack_
+- _Chef hat; more health_
+- _Long Blonde Hair; Win to get_
+- _Wizard cat; throw up fire balls _
+- _Sneaky hat; all enemies ignore you (an easy mode)_
+- _Helicopter hat; provides a “double jump”_
 
 ### Art/Audio: (Easy/Medium)
--_ Backgrounds, sprites, platforms, objects_
--_ Movement sounds_
--_ Music_
+- _Backgrounds, sprites, platforms, objects_
+- _Movement sounds_
+- _Music_
 
 ### Basic Level (Medium)
--_ Create a level that teaches the player the basics of the movement (of course everything is hinted at and never directly told to the player)_
--_ Moveable objects_
--_ Enemies (Yarn monster, Cucumber snakes) + movement for them_
--_ Checkpoints_
--_ Player interacting with world (opening doors, puzzle mechanisms, sound, etc)_
+- _Create a level that teaches the player the basics of the movement (of course everything is hinted at and never directly told to the player)_
+- _Moveable objects_
+- _Enemies (Yarn monster, Cucumber snakes) + movement for them_
+- _Checkpoints_
+- _Player interacting with world (opening doors, puzzle mechanisms, sound, etc)_
 
 ### Level Mechanics: (Medium)
--_ Platforms_
--_ Beds, making the player jump higher_
--_ Water, Cat takes damage when entering_
+- _Platforms_
+- _Beds, making the player jump higher_
+- _Water, Cat takes damage when entering_
 
 ### HUD: (Easy)
--_ Menu Play button_
--_ Menu Options button (shows key binds)_
--_ Menu quit button_
--_ Overlays (to show health, stamina, etc)_
+- _Menu Play button_
+- _Menu Options button (shows key binds)_
+- _Menu quit button_
+- _Overlays (to show health, stamina, etc)_
 
 
 # **Non-Mandatory:**
 
--_ Extra non-mandatory areas to explore (ex. Hidden areas)_
--_ More Levels_
--_ Level Picker_
+- _Extra non-mandatory areas to explore (ex. Hidden areas)_
+- _More Levels_
+- _Level Picker_
 
 
 
