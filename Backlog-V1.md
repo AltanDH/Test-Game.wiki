@@ -2,7 +2,7 @@
 # **MUST HAVE:**
 
 ### Basic Actions, and Attributes: (Easy/Medium)
--_ Movement (left, right, down, jump)_
+- _ Movement (left, right, down, jump)_
 -_ Grab onto wall ability (slide down but get a wall bounce)_
 -_ Attack (scratch + bite attack)_
 -_ Take damage from enemies_
