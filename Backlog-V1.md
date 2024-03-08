@@ -43,7 +43,7 @@ _- Menu quit button_
 _- Overlays (to show health, stamina, etc)_
 
 
-##**Non-Mandatory:**
+# **Non-Mandatory:**
 
 _- Extra non-mandatory areas to explore (ex. Hidden areas)_
 _- Level Picker_
