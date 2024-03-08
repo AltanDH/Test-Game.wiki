@@ -15,7 +15,7 @@
 - _Knight hat; gives defense and attack_
 - _Chef hat; more health_
 - _Long Blonde Hair; Win to get_
-- _Wizard cat; throw up fire balls _
+- _Wizard cat; throw up fire balls_
 - _Sneaky hat; all enemies ignore you (an easy mode)_
 - _Helicopter hat; provides a “double jump”_
 
