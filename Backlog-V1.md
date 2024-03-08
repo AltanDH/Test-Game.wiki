@@ -2,9 +2,9 @@
 # **MUST HAVE:**
 
 ### Basic Actions, and Attributes: (Easy/Medium)
-- _ Movement (left, right, down, jump)_
--_ Grab onto wall ability (slide down but get a wall bounce)_
--_ Attack (scratch + bite attack)_
+-  _Movement (left, right, down, jump)_
+-  _Grab onto wall ability (slide down but get a wall bounce)_
+- _Attack (scratch + bite attack)_
 -_ Take damage from enemies_
 -_ 9 lives/Health_
 -_ Regains health from fish and or cat food_
