@@ -31,7 +31,7 @@ _- Enemies (Yarn monster, Cucumber snakes) + movement for them_
 _- Checkpoints_
 _- Player interacting with world (opening doors, puzzle mechanisms, sound, etc)_
 
-LEVEL MECHANICS:
+Level Mechanics:
 _- Platforms_
 _- Beds, making the player jump higher_
 _- Water, Cat takes damage when entering_
@@ -43,7 +43,7 @@ _- Menu quit button_
 _- Overlays (to show health, stamina, etc)_
 
 
-**NON-MANDATORY:**
+**Non-Mandatory:**
 
 _- Extra non-mandatory areas to explore (ex. Hidden areas)_
 _- Level Picker_
