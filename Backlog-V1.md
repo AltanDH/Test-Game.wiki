@@ -1,7 +1,7 @@
 
 **MUST HAVE:**
 
-BASIC ACTIONS, and ATTRIBUTES:
+Basic Actions, and Attributes:
 - _Movement (left, right, down, jump)_
 _- Grab onto wall ability (slide down but get a wall bounce?)_
 _- Attack (scratch + bite attack)_
