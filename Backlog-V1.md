@@ -11,7 +11,7 @@
 - _Types of Hats (find along the way)_
 - _Status/equipment/buffs(for the items effect and the hats)_
 
-### Possible Hats: (Easy, but make code be easily modifiable)
+### Possible Hats: (Medium, but make code be easily modifiable)
 - _Knight hat; gives defense and attack_
 - _Chef hat; more health_
 - _Long Blonde Hair; Win to get_
