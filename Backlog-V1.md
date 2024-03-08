@@ -1,5 +1,5 @@
 
-# **MUST HAVE:**
+# **Must Have:**
 
 ### Basic Actions, and Attributes: (Easy/Medium)
 -  _Movement (left, right, down, jump)_
