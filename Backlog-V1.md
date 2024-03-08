@@ -3,7 +3,7 @@
 
 ### Basic Actions, and Attributes: (Easy/Medium)
 - _Movement (left, right, down, jump)_
-_- Grab onto wall ability (slide down but get a wall bounce?)_
+_- Grab onto wall ability (slide down but get a wall bounce)_
 _- Attack (scratch + bite attack)_
 _- Take damage from enemies_
 _- 9 lives/Health_
