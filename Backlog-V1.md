@@ -6,7 +6,7 @@ Basic Actions, and Attributes:
 _- Grab onto wall ability (slide down but get a wall bounce?)_
 _- Attack (scratch + bite attack)_
 _- Take damage from enemies_
-_- 9 lives_
+_- 9 lives/Health_
 _- Regains health from fish and or cat food_
 _- Types of Hats (find along the way)_
 _- Status/equipment/buffs(for the items effect and the hats)_
