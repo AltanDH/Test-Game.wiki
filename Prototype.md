@@ -1,4 +1,4 @@
-## Prototype:  Your prototype should focus on answering a few questions and follow a few guidelines:
+Your prototype should focus on answering a few questions and follow a few guidelines:
 
 ### Do the core interactions of the game work? Are they fun?
 -_We believe the core interactions of the game work nicely ......_
