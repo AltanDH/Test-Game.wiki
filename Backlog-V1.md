@@ -11,7 +11,7 @@
 - _As a player I want to discover new types of hats (find along the way) in order to open up new opportunities for unique gameplay_
 - _As a player I want to have status/equipment/buffs(for the items effect and the hats) to open up new opportunities for unique gameplay_
 
-### Possible Hats: (Hard, but make code be easily modifiable, Low priority)
+### Possible Hats: (Hard, but make code be easily modifiable; Low priority)
 - _As a player, I want to find and equip a Knight hat, which provides both defense and attack bonuses to my character_
 - _As a player, I want to discover a Chef hat that increases my character's health pool_
 - _As a player, I want to obtain Long Blonde Hair as a reward for beating the game_
@@ -31,12 +31,12 @@
 - _As a player, I want to encounter checkpoints throughout levels to save progress and respawn upon death_
 - _As a player, I want to interact with the game world, including opening doors, solving puzzles, and triggering various mechanisms as well as other unique puzzle mechanics_
 
-### Level Mechanics: (Medium, Medium Priority)
+### Level Mechanics: (Medium; Medium Priority)
 - _As a player, I want to navigate platforms of different shapes and sizes, requiring precise movement and timing_
 - _As a player, I want to encounter beds in levels that allow my character to jump higher when interacting with them_
 - _As a player, I want to avoid water areas in levels, as entering water will cause my character to take damage_
 
-### HUD: (Easy, High priority)
+### HUD: (Easy; High priority)
 - _As a player, I want a menu with buttons for starting the game, accessing options, and quitting_
 - _Menu Options button (shows key binds)_
 - _Menu quit button_
