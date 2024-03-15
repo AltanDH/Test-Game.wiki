@@ -29,7 +29,7 @@
 - _As a player, I want to encounter movable objects in levels that provide additional challenges or opportunities for solving puzzles_
 - _As a player, I want to face enemies such as Yarn monsters and Cucumber snakes, each with unique movement patterns and behaviors_
 - _As a player, I want to encounter checkpoints throughout levels to save progress and respawn upon death_
-- _As a player, I want to interact with the game world, including opening doors, solving puzzles, and triggering various mechanisms_
+- _As a player, I want to interact with the game world, including opening doors, solving puzzles, and triggering various mechanisms as well as other unique puzzle mechanics_
 
 ### Level Mechanics: (Medium)
 - _As a player, I want to navigate platforms of different shapes and sizes, requiring precise movement and timing_
