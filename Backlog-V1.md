@@ -11,7 +11,7 @@
 - _As a player I want to discover new types of hats (find along the way) in order to open up new opportunities for unique gameplay_
 - _As a player I want to have status/equipment/buffs(for the items effect and the hats) to open up new opportunities for unique gameplay_
 
-### Possible Hats: (Medium, but make code be easily modifiable)
+### Possible Hats: (Hard, but make code be easily modifiable)
 - _As a player, I want to find and equip a Knight hat, which provides both defense and attack bonuses to my character_
 - _As a player, I want to discover a Chef hat that increases my character's health pool_
 - _As a player, I want to obtain Long Blonde Hair as a reward for beating the game_
