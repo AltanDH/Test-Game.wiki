@@ -2,8 +2,10 @@
 # **Must Have:**
 
 ### Basic Actions, and Attributes: (Easy/Medium; Enemies, cat movement/attack are high priority)
--  _As a player I want to have movement (left, right, down, jump) in order to navigate my surroundings_
--  _As a player I want to be able to grab onto walls (slide down but get a wall bounce) in order to open up new opportunities_
+-  _As a player I want to have mo
+
+- _Movement (left, right, down, jump) in order to navigate my surroundings_
+- _As a player I want to be able to grab onto walls (slide down but get a wall bounce) in order to open up new opportunities_
 - _As a player I want to be able to attack (scratch + bite attack) in order to defend myself_
 - _As a player I want to take damage from enemies in order to be challenged_
 - _As a player I want to have 9 lives/Health in order to better fight enemies_
@@ -48,6 +50,8 @@
 - _As a player I want extra non-mandatory areas to explore (ex. Hidden areas)_
 - _As a player I want more levels to play through_
 - _As a player I want a level picker in order to continue where I left off or select any level that I have beaten at any time_
+
+
 
 
 
