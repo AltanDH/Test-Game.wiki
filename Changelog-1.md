@@ -1,0 +1,11 @@
+### Updates (Completed)
+- _ Basic WASD movement_
+- _ Wall grabbing and bouncing_ (the wall bounce needs to be fixed to bounce you in a direction and not any way the player wishes)
+- _ Enemy damaging player_
+- _ Enemy patrol path_
+- _ Health bar_
+- _ Health Functionality_
+- _ Health stat overlay_
+- _ Trigger mechanisms, keys, doors_
+- _ A level that teaches the player the basics of the game without babying them_
+- _ Menu, key binds, start button_
