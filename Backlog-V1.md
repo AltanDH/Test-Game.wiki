@@ -20,7 +20,7 @@
 - _As a player, I want to acquire the Helicopter hat, enabling my character to perform a double jump maneuver_
 
 ### Art/Audio: (Easy/Medium; Low priority)
-- _As a player, I want visually appealing backgrounds, sprites, and objects in the game to enhance the overall experience_
+- _As a player, I want visually appealing backgrounds, sprites, and objects in the game to enhance the overall experience_ (character and enemy sprites needed)
 - _As a player, I want movement sounds to accompany my character's actions for added immersion_
 - _As a player, I want engaging music that sets the mood and enhances the atmosphere of the game_
 
