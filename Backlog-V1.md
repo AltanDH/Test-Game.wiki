@@ -33,11 +33,11 @@
 
 ### Level Mechanics: (Medium; Medium Priority)
 - _~~As a player, I want to navigate platforms of different shapes and sizes, requiring precise movement and timing~~_
-- _As a player, I want to encounter beds in levels that allow my character to jump higher when interacting with them_
+- _~~As a player, I want to encounter beds in levels that allow my character to jump higher when interacting with them~~_
 - _As a player, I want to avoid water areas in levels, as entering water will cause my character to take damage_
 
 ### HUD: (Easy; High priority)
-- _As a player, I want a menu with buttons for starting the game, accessing options, and quitting_ (just needs quitting midgame)
+- _~~As a player, I want a menu with buttons for starting the game, accessing options, and quitting~~_
 - _~~Menu Options button (shows key binds)~~_
 - _~~Menu quit button~~_
 - _~~As a player, I want overlays on the screen to display important information such as health, stamina, and any active buffs or debuffs~~_
