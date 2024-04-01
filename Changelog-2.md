@@ -4,3 +4,4 @@
 - _Level 2 design completed_
 - _Added lever and door mechanics_
 - _Player is able to move to other levels_
+- _Added water with the addition that it damages and bounces the player upward and away from the water so they can escape_
