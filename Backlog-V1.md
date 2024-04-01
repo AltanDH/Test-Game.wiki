@@ -34,7 +34,7 @@
 ### Level Mechanics: (Medium; Medium Priority)
 - _~~As a player, I want to navigate platforms of different shapes and sizes, requiring precise movement and timing~~_
 - _~~As a player, I want to encounter beds in levels that allow my character to jump higher when interacting with them~~_
-- _As a player, I want to avoid water areas in levels, as entering water will cause my character to take damage_
+- _~~As a player, I want to avoid water areas in levels, as entering water will cause my character to take damage~~_
 
 ### HUD: (Easy; High priority)
 - _~~As a player, I want a menu with buttons for starting the game, accessing options, and quitting~~_
