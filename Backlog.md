@@ -28,7 +28,6 @@
 - _~~As a player I want to learn how to play the game through a level that teaches the player the basics of the movement (of course everything is hinted at and never directly told to the player)~~_
 - _As a player, I want to encounter movable objects in levels that provide additional challenges or opportunities for solving puzzles_
 - _~~As a player, I want to face enemies such as Yarn monsters and Cucumber snakes, each with unique movement patterns and behaviors~~_
-- _As a player, I want to encounter checkpoints throughout levels to save progress and respawn upon death_
 - _~~As a player, I want to interact with the game world, including opening doors, solving puzzles, and triggering various mechanisms as well as other unique puzzle mechanics~~_
 
 ### Level Mechanics: (Medium; Medium Priority)
@@ -48,6 +47,7 @@
 - _As a player I want extra non-mandatory areas to explore (ex. Hidden areas)_
 - _As a player I want more levels to play through_
 - _As a player I want a level picker in order to continue where I left off or select any level that I have beaten at any time_
+- _As a player, I want to encounter checkpoints throughout levels to save progress and respawn upon death (Levels would need to be big enough/dangerous enough)_
 
 
 
