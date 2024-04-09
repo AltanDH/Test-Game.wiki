@@ -4,7 +4,6 @@
 ### Basic Actions, and Attributes: (Easy/Medium; Enemies, cat movement/attack are high priority)
 - _~~Movement (left, right, down, jump) in order to navigate my surroundings~~_
 - _~~As a player I want to be able to grab onto walls (slide down but get a wall bounce) in order to open up new opportunities~~_ 
-- _As a player I want to be able to attack (scratch + bite attack) in order to defend myself_
 - _~~As a player I want to take damage from enemies in order to be challenged~~_
 - _~~As a player I want to have 9 lives/Health in order to better fight enemies~~_
 - _~~As a player I want to regains health from fish and or cat food~~_
@@ -48,6 +47,8 @@
 - _As a player I want a level picker in order to continue where I left off or select any level that I have beaten at any time_
 - _As a player, I want to encounter checkpoints throughout levels to save progress and respawn upon death (Levels would need to be big enough/dangerous enough)_
 - _As a player, I want to encounter movable objects in levels that provide additional challenges or opportunities for solving puzzles_
+- _As a player I want to fight smarter AI in order to make the game more challenging_
+- _As a player I want to be able to attack (scratch + bite attack) in order to defend myself from smarter AI_
 
 
 
