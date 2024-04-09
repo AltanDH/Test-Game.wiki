@@ -3,13 +3,13 @@
 
 ### Basic Actions, and Attributes: (Easy/Medium; Enemies, cat movement/attack are high priority)
 - _~~Movement (left, right, down, jump) in order to navigate my surroundings~~_
-- _As a player I want to be able to grab onto walls (slide down but get a wall bounce) in order to open up new opportunities_ (needs fixing)
+- _~~As a player I want to be able to grab onto walls (slide down but get a wall bounce) in order to open up new opportunities~~_ 
 - _As a player I want to be able to attack (scratch + bite attack) in order to defend myself_
 - _~~As a player I want to take damage from enemies in order to be challenged~~_
 - _~~As a player I want to have 9 lives/Health in order to better fight enemies~~_
-- _As a player I want to regains health from fish and or cat food_
+- _~~As a player I want to regains health from fish and or cat food~~_
 - _As a player I want to discover new types of hats (find along the way) in order to open up new opportunities for unique gameplay_
-- _As a player I want to have status/equipment/buffs(for the items effect and the hats) to open up new opportunities for unique gameplay_
+- _~~As a player I want to have status/equipment/buffs(for the items effect and the hats) to open up new opportunities for unique gameplay~~_
 
 ### Possible Hats: (Hard, but make code be easily modifiable; Low priority)
 - _As a player, I want to find and equip a Knight hat, which provides both defense and attack bonuses to my character_
