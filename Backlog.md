@@ -7,16 +7,16 @@
 - _~~As a player I want to take damage from enemies in order to be challenged~~_
 - _~~As a player I want to have 9 lives/Health in order to better fight enemies~~_
 - _~~As a player I want to regains health from fish and or cat food~~_
-- _As a player I want to discover new types of hats (find along the way) in order to open up new opportunities for unique gameplay_
+- _~~As a player I want to discover new types of hats (find along the way) in order to open up new opportunities for unique gameplay~~_
 - _~~As a player I want to have status/equipment/buffs(for the items effect and the hats) to open up new opportunities for unique gameplay~~_
 
-### Possible Hats: (Hard, but make code be easily modifiable; Low priority)
+### Possible Hats: (Hard, but make code be easily modifiable; Low priority, Don't need to do all)
 - _As a player, I want to find and equip a Knight hat, which provides both defense and attack bonuses to my character_
 - _As a player, I want to discover a Chef hat that increases my character's health pool_
 - _As a player, I want to obtain Long Blonde Hair as a reward for beating the game_
 - _As a player, I want to obtain the Wizard cat hat, allowing my character to throw fireballs as a ranged attack_
 - _As a player, I want to use sneaky hat which forces all enemies to ignore me for an easy mode_
-- _As a player, I want to acquire the Helicopter hat, enabling my character to perform a double jump maneuver_
+- _~~As a player, I want to acquire the Helicopter hat, enabling my character to perform a double jump maneuver~~_
 
 ### Art/Audio: (Easy/Medium; Low priority)
 - _~~As a player, I want visually appealing backgrounds, sprites, and objects in the game to enhance the overall experience~~_ 
