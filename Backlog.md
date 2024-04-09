@@ -20,7 +20,7 @@
 
 ### ~~Art/Audio: (Easy/Medium; Low priority)~~
 - _~~As a player, I want visually appealing backgrounds, sprites, and objects in the game to enhance the overall experience~~_ 
-- _~~As a player, I want movement sounds to accompany my character's actions for added immersion~~_
+- _~~As a player, I want lever sounds to accompany my character's actions for added immersion~~_
 - _~~As a player, I want engaging music that sets the mood and enhances the atmosphere of the game~~_
 
 ### ~~Basic Level (Medium; High priority)~~
