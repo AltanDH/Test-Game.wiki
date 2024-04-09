@@ -3,7 +3,7 @@
 
 ### ~~Basic Actions, and Attributes: (Easy/Medium; Enemies, cat movement/attack are high priority)~~
 - _~~Movement (left, right, down, jump) in order to navigate my surroundings~~_
-- _~~As a player I want to be able to grab onto walls (slide down but get a wall bounce) in order to open up new opportunities~~_ 
+- _~~As a player I want to be able to grab onto walls and climb in order to open up new opportunities~~_ 
 - _~~As a player I want to take damage from enemies in order to be challenged~~_
 - _~~As a player I want to have 9 lives/Health in order to better fight enemies~~_
 - _~~As a player I want to regains health from fish and or cat food~~_
